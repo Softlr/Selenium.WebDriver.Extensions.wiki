@@ -1,9 +1,9 @@
 # Installation
 The following packages are being distributed with each release
-* Selenium.WebDriver.Extensions.Core - constains the core selectors support including query selectors
-* Selenium.WebDriver.Extensions.JQuery - contains the jQuery support, depends on *Core* package
-* Selenium.WebDriver.Extensions.Sizzle - contains the Sizzle support, depends on *Core* package
-* Selenium.WebDriver.Extensions - contains all of the extensions, depends on all other packages
+* `Selenium.WebDriver.Extensions.Core` - constains the core selectors support including query selectors
+* `Selenium.WebDriver.Extensions.JQuery` - contains the jQuery support, depends on *Core* package
+* `Selenium.WebDriver.Extensions.Sizzle` - contains the Sizzle support, depends on *Core* package
+* `Selenium.WebDriver.Extensions` - contains all of the extensions, depends on all other packages
 
 If you want to install the "full" version of the extensions you can do that simply by running the following command in the Visual Studio Package Manager
 
