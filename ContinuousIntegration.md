@@ -1,6 +1,6 @@
 # Continuous integration
 
-The project uses continous integration to automate some of the tasks such as building, running tests, building documentation, creating and publishing nuGet packages and others. The main service for running those tasks is [AppVeyor](http://ci.appveyor.com/project/RaYell/selenium-helpers/) but the repository also comes with [NAnt](http://nant.sourceforge.net/) setup for running the automated tasks on local environment.
+The project uses continous integration to automate some of the tasks such as building, running tests, building documentation, creating and publishing nuGet packages and others. The main service for running those tasks is [AppVeyor](http://ci.appveyor.com/project/RaYell/selenium-helpers/) (.NET builds) and [Travis CI](https://travis-ci.org/RaYell/selenium-webdriver-extensions) (Mono builds) but the repository also comes with [NAnt](http://nant.sourceforge.net/) setup for running the automated tasks on local environment.
 
 # NAnt tasks
 
