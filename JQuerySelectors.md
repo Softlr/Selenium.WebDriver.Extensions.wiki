@@ -61,4 +61,4 @@ As, similarly to setters, event triggers can be chained
 driver.JQuery("button").MouseOver().Click();
 ```
 
-On thing to keep in mind in regards to this functionality is that it only supports the event triggerring. Adding event handlers is not supported.
+On thing to keep in mind in regards to this functionality is that it only supports the most basic event triggerring. Adding event handlers or additional event arguments is not supported.
