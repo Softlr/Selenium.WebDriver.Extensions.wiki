@@ -6,4 +6,4 @@ The extensions are distributed as a set of nuGet packages on the official nuget.
 
 ## How does it work?
 
-The extensions are provided as C# extensions methods. The new selectors are available via the new `By` class which is similar to build-in `By` class but it contains more methods. To achieve some of its extended functionalities the new type has been defined called `WebElement` which wraps the build-in `IWebElement` instance and a selector used to locate it on the page. The core selectors have also been wrapped to return `WebElement` so it can be used with new functionalities, but all of your existing code should work without having to change it in any way.
+The extensions are provided as C# extensions methods. The new selectors are available via the new `By` class which is similar to build-in `By` class but it contains more methods. To achieve some of its extended functionalities the new type has been defined called `WebElement` which wraps the build-in `IWebElement` instance and a selector used to locate it on the page. The core selectors have also been wrapped to implement a common interface `ISelector` that `WebElement` uses to enable new functionalities.
