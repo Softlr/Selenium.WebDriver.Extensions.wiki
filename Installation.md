@@ -17,3 +17,13 @@ For example, if you want only jQuery support you can add it with the following c
 ```pshell
 Install-Package Selenium.WebDriver.Extensions.JQuery
 ```
+
+#Uninstallation
+
+If you decide that you don't need the package anymore you can uninstall it also with the Visual Studio Package Manager by running the following command.
+
+```pshell
+Uninstall-Package Selenium.WebDriver.Extensions
+```
+
+You can check which packages you have installed in your project by checking its `packages.config` file.
