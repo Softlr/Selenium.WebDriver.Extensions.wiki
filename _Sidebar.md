@@ -7,6 +7,5 @@
  * [Other extensions](OtherExtensions)
 * **Extending the library**
  * [Project structure](ProjectStructure)
- * [Bug reporting](BugReporting)
- * [Requesting features](RequestFeature)
- * [Pull requests](PullRequests)
+ * [Continuous integration](ContinuousIntegration)
+ * [Contibuting](Contibuting)
