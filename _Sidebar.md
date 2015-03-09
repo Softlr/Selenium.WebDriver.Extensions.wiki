@@ -1,6 +1,6 @@
 * [Home](Home)
 * **Using the library**
- * [Requirements and supported drivers](Requirements)
+ * [Requirements](Requirements)
  * [Installation](Installation)
  * [Core selectors](CoreSelectors)
  * [jQuery selectors](JQuerySelectors)
