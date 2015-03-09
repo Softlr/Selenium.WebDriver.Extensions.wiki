@@ -1,6 +1,6 @@
 # jQuery Selectors
 
-Selenium.WebDriver.Extensions.JQuery library constains the implementation of jQuery selector that allows to utilize many of jQuery API features in Selenium. To have access to jQuery selector you need to reference the proper `By` class. The easiest method to do that is by adding following directive.
+`Selenium.WebDriver.Extensions.JQuery` library constains the implementation of jQuery selector that allows to utilize many of jQuery API features in Selenium. To have access to jQuery selector you need to reference the proper `By` class. The easiest method to do that is by adding following directive.
 
 ```csharp
 using By = Selenium.WebDriver.Extensions.JQuery.By;
@@ -10,6 +10,14 @@ You can then use jQuery selectors in a similar way as build-in Selenium selector
 
 ```csharp
 var result = driver.FindElement(By.JQuerySelector("div:visible"));
+```
+
+# jQuery loading
+The library can detect whether jQuery has been loaded on the page being tested and if it's not present it will be automatically loaded. However you can also control which version of the jQuery to use or even provide your own source for the jQuery library which can be useful if you run tests on a machine that doesn't have access to internet.
+
+```csharp
+driver.JQuery().Load("1.11.1"); // loads given version
+driver.JQuery().Load(new Uri("http://myserver.com/jquery-1.11.1.min.js")); // loads given library from URL
 ```
 
 # Traversing methods
