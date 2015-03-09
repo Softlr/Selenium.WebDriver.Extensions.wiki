@@ -5,7 +5,6 @@
  * [jQuery selectors](JQuerySelectors)
  * [Sizzle selectors](SizzleSelectors)
  * [Other extensions](OtherExtensions)
-* [How does it work](HowDoesItWork)
 * **Extending the library**
  * [Project structure](ProjectStructure)
  * [Bug reporting](BugReporting)
