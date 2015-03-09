@@ -13,5 +13,14 @@ Some of the more important tasks that have been defined are the following
 * `integration` - runs the integration tests
 * `coverage` - generates code coverage report
 * `pack` - prepares nuGet packages
-* `full` - builds the project against all .NET supported framework versions, runs the unit tests against all .NET supported framework versions, runs integration tests, generates code coverage report, generates documentation and nuGet packages
+* `full` - builds the project against all .NET supported framework versions, runs the unit tests against all .NET supported framework versions, runs integration tests, generates code coverage report, generates documentation and nuGet packages, if you don't specify a task, this one will be run as default
 * `full.skip.integration` - does the same as `full` but it ships the integration tests
+
+You can invoke those commands via command line. For example to execute build task you run
+```pshell
+go build
+```
+and if you run `full` process then you can simply run
+```pshell
+go
+```
