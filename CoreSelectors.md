@@ -18,7 +18,7 @@ var results = driver.FindElements(By.QuerySelector("div"));
 You can also specify the context of the query selector. You can do it by passing an instance of `ISelector`
 
 ```csharp
-var baseSelector = By.Id("myId"); // this has to be a "wrapped" selector
+var baseSelector = By.Id("myId"); // this has to be a ISelector implementation
 var results = driver.FindElements(By.QuerySelector("div", baseSelector));
 ```
 
