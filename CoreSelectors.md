@@ -25,5 +25,6 @@ var results = driver.FindElements(By.QuerySelector("div", baseSelector));
 or by specifying the JavaScript element as a string
 
 ```csharp
-var results = driver.FindElements(By.QuerySelector("div", "document.getElementById('myId')"));
+var results = driver.FindElements(
+  By.QuerySelector("div", "document.getElementById('myId')"));
 ```
