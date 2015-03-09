@@ -1,11 +1,17 @@
 # Core Selectors
 
-Selenium.WebDriver.Extensions.Core library constains the implementation of wrappers for all of the build-in selenium selector types which are: `ClassName, `CssSelector`, `Id`, `LinkText`, `PartialLinkText`, `Name, `TagName` and `XPath`. The purpose of the wrapper is to allow nesting those selectors as a context for new selector types.
+Selenium.WebDriver.Extensions.Core library constains the implementation of wrappers for all of the build-in selenium selector types which are: `ClassName`, `CssSelector`, `Id`, `LinkText`, `PartialLinkText`, `Name`, `TagName` and `XPath`. The purpose of the wrapper is to allow nesting those selectors as a context for new selector types as the wrapped selector implement a shared `ISelector` interface.
 
 To have access to those wrapped selector types you need to reference the proper `By` class. The easiest method to do that is by adding following directive.
 
 ```csharp
 using By = Selenium.WebDriver.Extensions.Core.By;
+```
+
+You can then use those selectors as if they were build-in Selenium selectors.
+
+```csharp
+var result = driver.FindElement(By.Id("myId"));
 ```
 
 # `QuerySelector`
