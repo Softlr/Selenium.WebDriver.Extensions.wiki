@@ -16,8 +16,11 @@ var result = driver.FindElement(By.JQuerySelector("div:visible"));
 The library can detect whether jQuery has been loaded on the page being tested and if it's not present it will be automatically loaded. However you can also control which version of the jQuery to use or even provide your own source for the jQuery library which can be useful if you run tests on a machine that doesn't have access to internet.
 
 ```csharp
-driver.JQuery().Load("1.11.1"); // loads given version
-driver.JQuery().Load(new Uri("http://myserver.com/jquery-1.11.1.min.js")); // loads given library from URL
+// loads given version
+driver.JQuery().Load("1.11.1");
+
+// load given library from URL
+driver.JQuery().Load(new Uri("http://myserver.com/jquery-1.11.1.min.js"));
 ```
 
 # Traversing methods
