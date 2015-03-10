@@ -8,5 +8,6 @@
  * [Other extensions](OtherExtensions)
 * **Extending the library**
  * [Project structure](ProjectStructure)
+ * [JavaScript](JavaScript)
  * [Continuous integration](ContinuousIntegration)
  * [Contibuting](Contibuting)
