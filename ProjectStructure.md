@@ -32,3 +32,4 @@ The project has the following build configurations defined
 * `Release-Net40` - same as `Release` but runs on .NET 4.0
 * `Release-Net35` - same as `Release` but runs on .NET 3.5
 * `Docs` - builds only documentation
+* `Mono` - similar to `Release` configuration, meant to be used to build project on Mono, integration tests project is excluded from build as it's setup is Windows-specific
