@@ -9,7 +9,7 @@ If you don't have NAnt installed on your environment your best option is to run 
 Some of the more important tasks that have been defined are the following
 * `build` - compiles the solution using default framework version which is 4.5, if you want to build it on older framework use the `build.net40` (for 4.0) or `build.net35` (for 3.5) tasks. `build.all` task will build the solution agains all of the supported frameworks.
 * `docs` - builds the documentation in HTML format
-* `test` - runs unit tests using using default framework version which is 4.5, if you want to test it on older framework use the `test.net40` (for 4.0) or `test.net35` (for 3.5) tasks. `test.all` task will test the solution agains all of the supported frameworks.
+* `test` - runs unit tests
 * `integration` - runs the integration tests
 * `coverage` - generates code coverage report
 * `pack` - prepares nuGet packages
