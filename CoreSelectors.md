@@ -5,6 +5,7 @@ Selenium.WebDriver.Extensions.Core library constains the implementation of wrapp
 To have access to those wrapped selector types you need to reference the proper `By` class. The easiest method to do that is by adding following directive.
 
 ```csharp
+using Selenium.WebDriver.Extensions.Core;
 using By = Selenium.WebDriver.Extensions.Core.By;
 ```
 
