@@ -9,7 +9,7 @@ To run psake tasks open the PowerShell console as an administrator and run `Set-
 Some of the more important tasks that have been defined are the following
 * `Clean` - cleans the solution output folders using all supported framework versions, if you want to perform a clean against a specific build configuration use the `Clean-Net45` (for 4.5), `Clean-Net40` (for 4.0), `Clean-Net35` (for 3.5) or `Clean-Docs` (for documentation) tasks
 * `Compile` - compiles the solution using all supported framework versions, if you want to build it only against a specific framework the `Compile-Net45` (for 4.5), `Compile-Net40` (for 4.0) or `Compile-Net35` (for 3.5) tasks
-* `Docs` - builds the documentation in HTML format
+* `Docs` - builds the documentation in HTML format, to generate documentation [Microsoft HTML Help Workshop](https://msdn.microsoft.com/en-us/library/ms669985.aspx) has to be installed
 * `Test` - runs unit tests
 * `Integration` - runs all of the integration tests, if you want to run only the integration tests against a specific browser use the `IntegrationPhantomJs`, `IntegrationChrome`, `IntegrationFirefox` or `IntegrationInternetExplorer` tasks
 * `AnalyzeCoverage` - generates code coverage XML file
