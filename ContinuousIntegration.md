@@ -23,7 +23,7 @@ You can invoke those commands via command line. For example to execute build tas
 ```pshell
 .\psake.ps1 CompileNet40
 ```
-and if you run default taskthen you can simply run
+and if you want to run the default all you need to do is
 ```pshell
 .\psake.ps1
 ```
