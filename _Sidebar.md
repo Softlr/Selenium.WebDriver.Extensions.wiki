@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Version 2](V2)
 * **Using the library**
  * [Requirements](Requirements)
  * [Installation](Installation)
