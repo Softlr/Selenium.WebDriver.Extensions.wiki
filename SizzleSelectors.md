@@ -12,13 +12,19 @@ You can then use Sizzle selectors in a similar way as build-in Selenium selector
 var result = driver.FindElement(By.SizzleSelector("div:visible"));
 ```
 
+If you don't want to override the `By` instance with `using` statement, you can still perform the search by creating `SizzleSelector` objects manually.
+
+```csharp
+var result = driver.FindElement(new SizzleSelector("div:visible"));
+```
+
 # Sizzle loading
 The library can detect whether Sizzle has been loaded on the page being tested and if it's not present it will be automatically loaded. However you can also control which version of the Sizzle to use or even provide your own source for the Sizzle library which can be useful if you run tests on a machine that doesn't have access to internet.
 
 ```csharp
 // loads given version
-driver.Sizzle().Load("2.1.1");
+driver.LoadSizzle("2.1.1");
 
 // loads given library from URL
-driver.Sizzle().Load(new Uri("http://myserver.com/sizzle-2.1.1.min.js"));
+driver.LoadSizzle(new Uri("http://myserver.com/sizzle-2.1.1.min.js"));
 ```
