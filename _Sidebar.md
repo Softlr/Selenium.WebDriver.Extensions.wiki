@@ -3,7 +3,6 @@
 * **Using the library**
  * [Requirements](Requirements)
  * [Installation](Installation)
- * [Core selectors](CoreSelectors)
  * [jQuery selectors](JQuerySelectors)
  * [Sizzle selectors](SizzleSelectors)
  * [Other extensions](OtherExtensions)
