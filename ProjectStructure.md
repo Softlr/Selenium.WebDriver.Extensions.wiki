@@ -1,22 +1,11 @@
 # Project structure
 
-The solution is divided into projects corresponding with the nuGet packages that are distributed with each release.
+The solution is divided into source and test projects. Unit tests and integration tests are split into separate assemblies.
 
 ```
 src\
   Selenium.WebDriver.Extensions.Core
-  Selenium.WebDriver.Extensions.JQuery
-  Selenium.WebDriver.Extensions.Sizzle
-  Selenium.WebDriver.Extensions
-```
-
-The test projects correspond to the source projects they mean to test, and there's also additional project for integration tests.
-
-```
 test\
-  Selenium.WebDriver.Extensions.Core.Tests
-  Selenium.WebDriver.Extensions.JQuery.Tests
-  Selenium.WebDriver.Extensions.Sizzle.Tests
   Selenium.WebDriver.Extensions.Tests
   Selenium.WebDriver.Extensions.IntegrationTests
 ```
