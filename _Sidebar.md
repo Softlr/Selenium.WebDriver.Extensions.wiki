@@ -6,10 +6,10 @@
  * [Installation](Installation)
  * [Uninstallation](Uninstallation)
  * [jQuery extensions](jQuery Extensions)
- * [Sizzle selectors](SizzleSelectors)
- * [Other extensions](OtherExtensions)
+ * [Sizzle selectors](Sizzle Extensions)
+ * [Other extensions](Other Extensions)
 * **Extending the library**
- * [Project structure](ProjectStructure)
+ * [Project structure](Project Structure)
  * [JavaScript](JavaScript)
  * [Continuous integration](Continuous Integration)
  * [Contibuting](Contibuting)
