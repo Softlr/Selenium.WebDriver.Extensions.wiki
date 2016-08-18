@@ -1,4 +1,3 @@
-# Version 2
 The new features of V2 include::
 * Selectors inheriting from `OpenQA.Selenium.By` class. V1 of the application used the trick to run the custom selectors (extension methods, object wrappers etc.) and in the end it was quite difficult to tell which part it handled by the extensions and which by Selenium core. V2 will include completely rewritten JQuery and Sizzle selectors that will inherit from `By` class to avoid those kind of tricks.
 * Removal of redundant core selectors. V1 contains implementation of core Selenium selectors using custom `QuerySelector` class. The purpose of this class is to wrap the results in custom `WebElement` class for them to be reused while determining the context of the subsequent call. With the implementation of `By` class, they will no longer be needed and will be removed from the library.
