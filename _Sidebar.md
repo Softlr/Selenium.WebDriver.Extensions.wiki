@@ -5,7 +5,7 @@
  * [Requirements](Requirements)
  * [Installation](Installation)
  * [Uninstallation](Uninstallation)
- * [jQuery selectors](JQuerySelectors)
+ * [jQuery extensions](jQuery Extensions)
  * [Sizzle selectors](SizzleSelectors)
  * [Other extensions](OtherExtensions)
 * **Extending the library**
