@@ -1,4 +1,3 @@
-# Version 3
 Version 3 is currently work in progress. No release date has been set yet.
 
 The features of V3 include:
