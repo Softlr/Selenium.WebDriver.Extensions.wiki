@@ -4,6 +4,7 @@
 * **Using the library**
  * [Requirements](Requirements)
  * [Installation](Installation)
+ * [Uninstallation](Uninstallation)
  * [jQuery selectors](JQuerySelectors)
  * [Sizzle selectors](SizzleSelectors)
  * [Other extensions](OtherExtensions)
