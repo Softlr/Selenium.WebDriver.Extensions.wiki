@@ -10,5 +10,5 @@
 * **Extending the library**
  * [Project structure](ProjectStructure)
  * [JavaScript](JavaScript)
- * [Continuous integration](ContinuousIntegration)
+ * [Continuous integration](Continuous Integration)
  * [Contibuting](Contibuting)
