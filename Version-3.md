@@ -9,3 +9,4 @@ The features of V3 include:
 * Code documentation files added to NuGet package.
 * Fluent assertions utilized in tests.
 * Integration tests for Microsoft Edge added.
+* Extension name reverted to `Selenium.WebDriver.Extensions` so that it is not confusing that this package comes from a different vendor
