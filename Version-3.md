@@ -1,7 +1,7 @@
 Version 3 is currently work in progress. No release date has been set yet.
 
-The features of V3 include:
-* .NET 4.6 support added, .NET 3.5 support dropped (and .NET 3.5 hacks removed).
+The features and changes of V3 include:
+* .NET 3.5, 4.0 and Mono support dropped (and hacks removed).
 * C# 6 language features utilized.
 * Better performance due to lack of hacks and refactoring of the library.
 * StyleCop replaced by StyleCop.Analyzers which better integrates with Roslyn.
