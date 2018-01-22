@@ -1,6 +1,6 @@
 * [Home](Home)
-* [Version 2](Version2)
-* [Version 3](Version3)
+* [Version 2](Version-2)
+* [Version 3](Version-3)
 * **Using the library**
  * [Requirements](Requirements)
  * [Installation](Installation)
