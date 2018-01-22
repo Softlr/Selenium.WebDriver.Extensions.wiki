@@ -4,7 +4,7 @@ The solution is divided into source and test projects. Unit tests and integratio
 
 ```
 src\
-  Selenium.WebDriver.Extensions.Core
+  Selenium.WebDriver.Extensions
 test\
   Selenium.WebDriver.Extensions.Tests
   Selenium.WebDriver.Extensions.IntegrationTests
