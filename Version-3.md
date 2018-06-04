@@ -1,5 +1,3 @@
-Version 3 is currently work in progress. No release date has been set yet.
-
 The features and changes of V3 include:
 * .NET 3.5, 4.0 and Mono support dropped (and hacks removed).
 * C# 6 language features utilized.
