@@ -3,7 +3,7 @@
 `Selenium.WebDriver.Extensions` library constains the implementation of jQuery selector that allows to utilize many of jQuery API features in Selenium. To have access to jQuery selector you need to reference the proper `By` class. The easiest method to do that is by adding following directive.
 
 ```csharp
-using By = OpenQA.Selenium.Extensions.By;
+using By = Selenium.WebDriver.Extensions.By;
 ```
 
 You can then use jQuery selectors in a similar way as build-in Selenium selectors.
