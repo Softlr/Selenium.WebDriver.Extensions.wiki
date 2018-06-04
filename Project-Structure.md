@@ -11,4 +11,4 @@ test\
 ```
 
 # Integration tests
-Application features are tested using integration tests on Internet Explorer, Chrome, Firefox and PhantomJS. Please note that while the NuGet packages required for Internet Explorer, Chrome and PhantomJS are going to be fetched by build script, you should manually add path to those drivers into your environment's `PATH` variable.
+Application features are tested using integration tests on Internet Explorer, Chrome, Firefox and Edge.
